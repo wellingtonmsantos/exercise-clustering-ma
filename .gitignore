@@ -1,0 +1,27 @@
+# === DADOS CONFIDENCIAIS — NUNCA COMMITAR ===
+data/
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/database_from_raw/.gitkeep
+!data/annotations/.gitkeep
+
+# Relatórios com outputs de dados
+reports/
+
+# Ambientes virtuais
+.venv/
+.venv311/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Variáveis de ambiente
+.env
+
+# Arquivos de sessão e ferramentas locais
+.claude/
+25.1.1
+powershell

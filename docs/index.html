@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clustering Exercise Interventions — Interactive Results</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #1a1d27;
+      --accent: #4f8ef7;
+      --accent2: #a78bfa;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #2d3148;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+
+    header {
+      max-width: 900px;
+      margin: 0 auto 3rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: .5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: .95rem;
+      line-height: 1.6;
+      max-width: 650px;
+      margin: .5rem auto 0;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 2rem;
+      color: var(--accent2);
+      text-decoration: none;
+      font-size: .9rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    .section {
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent2);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: .5rem;
+      margin-bottom: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: .75rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: .9rem 1rem;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: .3rem;
+      transition: border-color .15s, transform .1s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .card .name {
+      font-weight: 600;
+      font-size: .95rem;
+    }
+
+    .card .clusters {
+      font-size: .78rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: .7rem;
+      padding: .15rem .45rem;
+      border-radius: 999px;
+      background: #2d3148;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .82rem;
+      margin-top: 3rem;
+    }
+    footer a { color: var(--accent2); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <a class="back-link" href="../README.md">← Back to Repository</a>
+  <h1>Interactive Clustering Results</h1>
+  <p>
+    Unsupervised clustering of exercise interventions applied to a systematic review of
+    inflammatory and metabolic biomarkers in older adults.
+    Each chart shows how the distribution of exercise protocol characteristics
+    differs across cluster assignments for a specific biomarker.
+  </p>
+</header>
+
+<!-- ── Composite analyses ─────────────────────────────── -->
+<section class="section">
+  <h2>Composite Analyses</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/body composition_K3_categorias_por_variavel.html">
+      <span class="name">Body Composition</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+    <a class="card" href="../results/interactive/body composition_K4_categorias_por_variavel.html">
+      <span class="name">Body Composition</span>
+      <span class="clusters"><span class="badge">K=4</span></span>
+    </a>
+    <a class="card" href="../results/interactive/glucose metabolism_K2_categorias_por_variavel.html">
+      <span class="name">Glucose Metabolism</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/glucose metabolism_K3_categorias_por_variavel.html">
+      <span class="name">Glucose Metabolism</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+    <a class="card" href="../results/interactive/glucose metabolism_K4_categorias_por_variavel.html">
+      <span class="name">Glucose Metabolism</span>
+      <span class="clusters"><span class="badge">K=4</span></span>
+    </a>
+    <a class="card" href="../results/interactive/inflammatory marker_K2_categorias_por_variavel.html">
+      <span class="name">Inflammatory Markers</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/inflammatory marker_K4_categorias_por_variavel.html">
+      <span class="name">Inflammatory Markers</span>
+      <span class="clusters"><span class="badge">K=4</span></span>
+    </a>
+    <a class="card" href="../results/interactive/lipid metabolism_K2_categorias_por_variavel.html">
+      <span class="name">Lipid Metabolism</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/lipid metabolism_K3_categorias_por_variavel.html">
+      <span class="name">Lipid Metabolism</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+    <a class="card" href="../results/interactive/sytemic metabolism_K2_categorias_por_variavel.html">
+      <span class="name">Systemic Metabolism</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/sytemic metabolism_K3_categorias_por_variavel.html">
+      <span class="name">Systemic Metabolism</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Body Composition ───────────────────────────────── -->
+<section class="section">
+  <h2>Body Composition</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/Body mass  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Body Mass</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/Fat mass  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Fat Mass</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/Muscle mass  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Muscle Mass</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/BMI Cat improvement  Difference_K3_categorias_por_variavel.html">
+      <span class="name">BMI (improvement)</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Glucose Metabolism ─────────────────────────────── -->
+<section class="section">
+  <h2>Glucose Metabolism</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/Glucose  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Glucose</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/Insulin  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Insulin</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/HOMA-IR  Difference_K3_categorias_por_variavel.html">
+      <span class="name">HOMA-IR</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+    <a class="card" href="../results/interactive/HbA1c  Difference_K4_categorias_por_variavel.html">
+      <span class="name">HbA1c</span>
+      <span class="clusters"><span class="badge">K=4</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Lipid Metabolism ───────────────────────────────── -->
+<section class="section">
+  <h2>Lipid Metabolism</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/HDL-C  Difference_K2_categorias_por_variavel.html">
+      <span class="name">HDL-C</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/LDL-C  Difference_K3_categorias_por_variavel.html">
+      <span class="name">LDL-C</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+    <a class="card" href="../results/interactive/TC  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Total Cholesterol</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/TG  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Triglycerides</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Inflammatory Markers ───────────────────────────── -->
+<section class="section">
+  <h2>Inflammatory Markers</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/CRP Cat  Difference_K2_categorias_por_variavel.html">
+      <span class="name">CRP</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/IL-6 Cat  Difference_K2_categorias_por_variavel.html">
+      <span class="name">IL-6</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/IL-1b  Difference_K2_categorias_por_variavel.html">
+      <span class="name">IL-1β</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/TNFa  Difference_K4_categorias_por_variavel.html">
+      <span class="name">TNF-α</span>
+      <span class="clusters"><span class="badge">K=4</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Systemic / Other ───────────────────────────────── -->
+<section class="section">
+  <h2>Systemic & Other Markers</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/Adiponectin  Difference_K5_categorias_por_variavel.html">
+      <span class="name">Adiponectin</span>
+      <span class="clusters"><span class="badge">K=5</span></span>
+    </a>
+    <a class="card" href="../results/interactive/Leptin  Difference_K2_categorias_por_variavel.html">
+      <span class="name">Leptin</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/IGF-1 increase  Difference_K2_categorias_por_variavel.html">
+      <span class="name">IGF-1 (increase)</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/IGF-1 decrease  Difference_K2_categorias_por_variavel.html">
+      <span class="name">IGF-1 (decrease)</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/VO2max  Difference_K3_categorias_por_variavel.html">
+      <span class="name">VO₂max</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ── Summary ────────────────────────────────────────── -->
+<section class="section">
+  <h2>Summary Charts</h2>
+  <div class="grid">
+    <a class="card" href="../results/interactive/Y_K2_categorias_por_variavel.html">
+      <span class="name">Effect (Y/N)</span>
+      <span class="clusters"><span class="badge">K=2</span></span>
+    </a>
+    <a class="card" href="../results/interactive/N_K3_categorias_por_variavel.html">
+      <span class="name">Sample Size (N)</span>
+      <span class="clusters"><span class="badge">K=3</span></span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>
+    Analysis by Wellington Santos ·
+    <a href="https://github.com/wellington-santos/exercise-clustering-ma">GitHub Repository</a>
+  </p>
+</footer>
+
+</body>
+</html>
